@@ -1,44 +1,109 @@
-# Hi there 👋  
-I’m **S M Nabil Ausaf** (GitHub: [AvengerNabil](https://github.com/AvengerNabil))  
-CSE student at Dhaka International University, aspiring IT entrepreneur.
+<!-- 
+  README for AvengerNabil (S M Nabil Ausaf)
+  Inspired by modern GitHub profiles with charts, badges & interactive stats
+-->
+
+<h1 align="center">Hi 👋, I'm S M Nabil Ausaf</h1>
+<h3 align="center">CSE Student | Developer | Competitive Programmer | Future IT Entrepreneur</h3>
+
+<p align="center">
+  <a href="https://github.com/AvengerNabil"><img src="https://img.shields.io/github/followers/AvengerNabil?label=Followers&style=for-the-badge&logo=github" /></a>
+  <a href="https://codeforces.com/profile/AvengerNabil"><img src="https://img.shields.io/badge/Codeforces-AvengerNabil-blue?style=for-the-badge&logo=codeforces" /></a>
+  <a href="mailto:"><img src="https://img.shields.io/badge/Let's%20Connect!-Contact-blueviolet?style=for-the-badge&logo=gmail" /></a>
+</p>
 
 ---
 
-## 🧑‍💻 About Me  
-- I’m currently studying Computer Science & Engineering (CSE).  
-- I have two years of experience teaching tuition.  
-- My goal is to build a career in the IT sector without spending a large amount of money.  
-- I enjoy building projects in C, Java and Python (and exploring new technologies).  
-- I’m also improving my competitive programming skills; on Codeforces you can find me as [AvengerNabil](https://codeforces.com/profile/AvengerNabil) (rating: 805 / “Newbie”, with **366 problems solved**). :contentReference[oaicite:0]{index=0}  
-- I love working on both practical applications (apps, GUIs, tools) and learning algorithms & data structures.
+## 🚀 About Me
+
+- 🎓 **CSE Student** at Dhaka International University  
+- 🧠 Passionate about **AI, Game Dev, and App Development**  
+- 💼 Aspiring **IT Entrepreneur** — building projects with minimal cost and maximum creativity  
+- 💬 I have **2 years of tuition teaching experience**  
+- ⚡ Exploring **C, Java, Python, and Flutter**  
 
 ---
 
-## 💼 My Projects  
-Here are some of my works you can check out:  
-- **sudoku_solver** — A Java GUI application for solving Sudoku puzzles. :contentReference[oaicite:1]{index=1}  
-- **nabil-portfolio** — My personal portfolio site built with HTML. :contentReference[oaicite:2]{index=2}  
-- **Projectrs** — A collection of assorted projects in different languages. :contentReference[oaicite:3]{index=3}  
-- **code** — My miscellaneous code snippets and small programs. :contentReference[oaicite:4]{index=4}  
+## 🧰 Languages & Tools
 
-—as well as many more to come as I continue learning and building.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,java,python,flutter,dart,html,css,javascript,firebase,git,github,linux,vscode,figma&theme=light" />
+</p>
 
 ---
 
-## 🎯 My Current Focus  
-- Enhancing GUI development skills in Java and Python (for example: a color-coded Sudoku Solver).  
-- Building mobile and desktop apps with real-world features (chat apps, map integrations, virus scanner tools).  
-- Improving algorithmic thinking: implementing sorting algorithms with lab-report style documentation; crafting LL(1) grammars; developing games like “Bubble Shooter” and “Sorting the Colorful Birds”.  
-- Launching my own IT business venture: combining my coding/teaching experience into services and products that offer value while keeping costs low.
+## 📈 GitHub Stats & Activity
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=AvengerNabil&show_icons=true&theme=radical" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=AvengerNabil&theme=radical" />
+</p>
+
+<p align="center">
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=AvengerNabil&theme=react-dark&hide_border=true&area=true" />
+</p>
 
 ---
 
-## 📫 Connect with Me  
-- GitHub: [AvengerNabil](https://github.com/AvengerNabil)  
-- Codeforces: [AvengerNabil](https://codeforces.com/profile/AvengerNabil)  
-- Open to collaboration, tutoring, app-development partnerships, or startup ideas. Feel free to reach out!
+## 🧮 Codeforces Stats
+
+<p align="center">
+  <a href="https://codeforces.com/profile/AvengerNabil">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=AvengerNabil&theme=github_dark" alt="Codeforces Stats" />
+  </a>
+</p>
+
+**🏆 Rating:** 805 (Newbie)  
+**💪 Problems Solved:** 366+  
 
 ---
 
-> “The only way to do great work is to love what you do.” – Steve Jobs  
-> I’m on the journey of learning and building. Let’s grow together!
+## 💻 My Top Projects
+
+| Project | Description | Technologies |
+|----------|--------------|--------------|
+| [💬 Chat App](https://github.com/AvengerNabil) | Flutter + Firebase chat prototype with login & history | Flutter, Firebase |
+| [🎮 Bubble Shooter](https://github.com/AvengerNabil) | Python (Pygame) game with grid-based logic & scoring | Python, Pygame |
+| [🧩 Sudoku Solver](https://github.com/AvengerNabil) | Color-coded Java GUI Sudoku Solver | Java, Swing |
+| [🦠 Virus Scanner](https://github.com/AvengerNabil) | Real-time scanner with VirusTotal API & quarantine | Python, Threading, API |
+| [🌐 Portfolio Website](https://avengernabil.github.io/nabil-portfolio/) | Responsive portfolio website with project showcase | HTML, CSS, JS |
+
+---
+
+## 🧭 Current Focus
+
+- 🚧 Building **smart apps** using Python & Flutter  
+- 🧩 Improving **problem-solving & algorithm design**  
+- 🌱 Learning **backend & API security**  
+- 💡 Planning a **startup in the IT sector**
+
+---
+
+## 🏅 Achievements & Highlights
+
+- ✅ 350+ GitHub commits and growing  
+- 🧠 366+ problems solved on Codeforces  
+- 📚 Created multiple educational & game-based Python projects  
+- ✨ Built apps integrating Firebase, OpenAI API & advanced threading logic  
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/AvengerNabil"><img src="https://img.icons8.com/material/48/000000/github.png" width="40" /></a>
+  <a href="https://codeforces.com/profile/AvengerNabil"><img src="https://img.icons8.com/color/48/000000/codeforces.png" width="40" /></a>
+  <a href="https://avengernabil.github.io/nabil-portfolio/"><img src="https://img.icons8.com/fluency/48/domain.png" width="40" /></a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=AvengerNabil&theme=onedark&no-frame=true&row=1&column=6" />
+</p>
+
+---
+
+> 💬 *“The only way to do great work is to love what you do.” – Steve Jobs*
+
+<p align="center">⭐ If you like my work, consider giving a star!</p>
